@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MsaApplication<msa>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.msa.msa.MsaApplication",
+            "projectName": "msa",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-MsbApplication<msb>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.msb.msb.MsbApplication",
+            "projectName": "msb",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
